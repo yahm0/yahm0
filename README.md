@@ -1,30 +1,38 @@
+<div align="center">
+
 # Adam Nuccio
 
-**Data engineering, statistical modeling and applied mathematics** · Tampa, FL
+**Data engineering · Statistical modeling · Applied mathematics**
 
-[Portfolio](https://adamnuccio.com) · [LinkedIn](https://www.linkedin.com/in/adam-nuccio/) · [adam@adamnuccio.com](mailto:adam@adamnuccio.com)
+Tampa, FL
 
-## Modeling and mathematics
+[![Portfolio](https://img.shields.io/badge/Portfolio-adamnuccio.com-1f6feb?style=flat-square)](https://adamnuccio.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-adam--nuccio-0a66c2?style=flat-square)](https://www.linkedin.com/in/adam-nuccio/)
+[![Email](https://img.shields.io/badge/Email-adam%40adamnuccio.com-444c56?style=flat-square)](mailto:adam@adamnuccio.com)
 
-- **[Selling a Decaying Asset: A Markov Stopping Rule](https://github.com/yahm0/Selling-a-Decaying-Asset-A-Markov-Stopping-Rule)** ([paper](https://github.com/yahm0/Selling-a-Decaying-Asset-A-Markov-Stopping-Rule/blob/main/paper/markov-stopping.pdf)): when to sell an asset whose quality changes at random. Proves the best rule is a threshold and compares it with simpler rules. Julia, with a MATLAB check.
-- **[Modeling DNA Evolution as a Markov Chain](https://github.com/yahm0/Modeling-DNA-Evolution-as-a-Markov-Chain)** ([paper](https://github.com/yahm0/Modeling-DNA-Evolution-as-a-Markov-Chain/blob/main/paper/jukes-cantor.pdf)): exact convergence time for the Jukes-Cantor model, and when its estimate of elapsed time breaks down. Julia, with a MATLAB check.
-- **[The Geometry of Bezier Curves in Typography](https://github.com/yahm0/The-Geometry-of-Bezier-Curves-in-Typography)**: how curves and linear transformations define digital type. MATLAB and LaTeX.
-- **[Linear Transformations](https://github.com/yahm0/linear-transformations-report)**: an illustrated report. MATLAB and LaTeX.
+</div>
 
-## Cloud and data engineering
+### Featured projects
 
-- **[Invoice Tracker Automation](https://github.com/yahm0/InvoiceTrackerAutomation)**: reads invoice emails and PDFs and logs them to a Google Sheet, with duplicate handling and automated tests. Google Apps Script.
-- **[Infrastructure as Code](https://github.com/yahm0/Infrastructure-as-Code-Example)**: a private AWS network, database, access roles and encrypted storage across dev, staging and prod. Terraform.
+| Project | What it does | Built with |
+|:--|:--|:--|
+| **[Selling a Decaying Asset](https://github.com/yahm0/Selling-a-Decaying-Asset-A-Markov-Stopping-Rule)** · [paper](https://github.com/yahm0/Selling-a-Decaying-Asset-A-Markov-Stopping-Rule/blob/main/paper/markov-stopping.pdf) | Finds and proves the best time to sell an asset whose quality changes at random | Julia |
+| **[DNA Evolution as a Markov Chain](https://github.com/yahm0/Modeling-DNA-Evolution-as-a-Markov-Chain)** · [paper](https://github.com/yahm0/Modeling-DNA-Evolution-as-a-Markov-Chain/blob/main/paper/jukes-cantor.pdf) | Works out how fast DNA drifts, and when that estimate breaks down | Julia |
+| **[Invoice Tracker](https://github.com/yahm0/InvoiceTrackerAutomation)** | Turns invoice emails and PDFs into rows in a Google Sheet | Apps Script |
+| **[Infrastructure as Code](https://github.com/yahm0/Infrastructure-as-Code-Example)** | Sets up a private AWS environment for dev, staging and prod | Terraform |
 
-## Tools
+### Toolbox
 
-**Languages:** Python, SQL, MATLAB, Maple, C#, JavaScript, Bash, and learning Julia<br>
-**Data and ML:** dbt, Pandas, NumPy, SciPy, PostgreSQL, Athena, DynamoDB, Power BI, scikit-learn, PyTorch<br>
-**Cloud:** AWS, Azure, Google Cloud, Terraform, CloudFormation, Docker, GitHub Actions<br>
-**Certifications:** AWS Machine Learning Specialty, AWS Machine Learning Engineer Associate, AWS Solutions Architect Associate
+**Languages** · Python, SQL, Julia (learning), MATLAB, C#, JavaScript<br>
+**Data and ML** · dbt, Pandas, NumPy, PostgreSQL, Athena, Power BI, scikit-learn, PyTorch<br>
+**Cloud** · AWS, Azure, Google Cloud, Terraform, Docker, GitHub Actions
+
+### AWS certifications
+
+Machine Learning Specialty · Machine Learning Engineer Associate · Solutions Architect Associate
 
 <details>
-<summary>Language statistics across my repositories</summary>
+<summary>Language statistics</summary>
 
 ![Languages by lines of code](./stats/languages-by-lines.svg)
 
