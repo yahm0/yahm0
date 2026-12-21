@@ -1,33 +1,35 @@
-# 👋 Hello, I’m Adam Nuccio
+# Adam Nuccio
 
-I’m interested in **IT leadership, cloud computing, and software development**.
+**Data engineering, statistical modeling and applied mathematics** · Tampa, FL
 
-I’m currently learning **advanced machine learning techniques** and continuing to improve my **web development** skills.
+I'm completing a B.S. in Mathematics (Computational & Applied) at the University of South Florida, expected May 2027. My background includes building and running an IT department as Director of IT, a cloud consulting internship at AWS, and service in the U.S. Navy. I also founded [Terminal Software](https://terminalsoftware.gg), an independent game studio.
 
-I’m looking to collaborate on:
+[Portfolio](https://adamnuccio.com) · [LinkedIn](https://www.linkedin.com/in/adam-nuccio/) · [adam@adamnuccio.com](mailto:adam@adamnuccio.com)
 
-* Cloud infrastructure solutions
-* Machine learning engineering projects
-* Data center optimization
-* Open-source tooling
-* Web applications
-* Video game development
+## Modeling and mathematics
 
-## 📊 GitHub Language Stats
+- **[Selling a Decaying Asset: A Markov Stopping Rule](https://github.com/yahm0/Selling-a-Decaying-Asset-A-Markov-Stopping-Rule)** ([paper](https://github.com/yahm0/Selling-a-Decaying-Asset-A-Markov-Stopping-Rule/blob/main/paper/markov-stopping.pdf)): when to sell an asset whose quality changes at random. Proves the best rule is a threshold and compares it with simpler rules. Julia, with a MATLAB check.
+- **[Modeling DNA Evolution as a Markov Chain](https://github.com/yahm0/Modeling-DNA-Evolution-as-a-Markov-Chain)** ([paper](https://github.com/yahm0/Modeling-DNA-Evolution-as-a-Markov-Chain/blob/main/paper/jukes-cantor.pdf)): exact convergence time for the Jukes-Cantor model, and when its estimate of elapsed time breaks down. Julia, with a MATLAB check.
+- **[The Geometry of Bezier Curves in Typography](https://github.com/yahm0/The-Geometry-of-Bezier-Curves-in-Typography)**: how curves and linear transformations define digital type. MATLAB and LaTeX.
+- **[Linear Transformations](https://github.com/yahm0/linear-transformations-report)**: an illustrated report. MATLAB and LaTeX.
 
-### Languages by Lines of Code
+## Cloud and data engineering
 
-![Languages by Lines of Code](./stats/languages-by-lines.svg)
+- **[Invoice Tracker Automation](https://github.com/yahm0/InvoiceTrackerAutomation)**: reads invoice emails and PDFs and logs them to a Google Sheet, with duplicate handling and automated tests. Google Apps Script.
+- **[Infrastructure as Code](https://github.com/yahm0/Infrastructure-as-Code-Example)**: a private AWS network, database, access roles and encrypted storage across dev, staging and prod. Terraform.
 
-### Languages by Repository Count
+## Tools
 
-![Languages by Repository Count](./stats/languages-by-repos.svg)
+**Languages:** Python, SQL, MATLAB, Maple, C#, JavaScript, Bash, and learning Julia<br>
+**Data and ML:** dbt, Pandas, NumPy, SciPy, PostgreSQL, Athena, DynamoDB, Power BI, scikit-learn, PyTorch<br>
+**Cloud:** AWS, Azure, Google Cloud, Terraform, CloudFormation, Docker, GitHub Actions<br>
+**Certifications:** AWS Machine Learning Specialty, AWS Machine Learning Engineer Associate, AWS Solutions Architect Associate
 
-## 📫 Contact
+<details>
+<summary>Language statistics across my repositories</summary>
 
-* LinkedIn: [linkedin.com/in/adam-nuccio](https://www.linkedin.com/in/adam-nuccio/)
-* Email: [adam@adamnuccio.com](mailto:adam@adamnuccio.com)
+![Languages by lines of code](./stats/languages-by-lines.svg)
 
-<!---
-yahm0/yahm0 is a special repository because its README.md appears on your GitHub profile.
---->
+![Languages by repository count](./stats/languages-by-repos.svg)
+
+</details>
