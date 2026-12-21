@@ -27,10 +27,6 @@ Tampa, FL
 **Data and ML** · dbt, Pandas, NumPy, PostgreSQL, Athena, Power BI, scikit-learn, PyTorch<br>
 **Cloud** · AWS, Azure, Google Cloud, Terraform, Docker, GitHub Actions
 
-### AWS certifications
-
-Machine Learning Specialty · Machine Learning Engineer Associate · Solutions Architect Associate
-
 <details>
 <summary>Language statistics</summary>
 
