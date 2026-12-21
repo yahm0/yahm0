@@ -2,8 +2,6 @@
 
 **Data engineering, statistical modeling and applied mathematics** · Tampa, FL
 
-I'm completing a B.S. in Mathematics (Computational & Applied) at the University of South Florida, expected May 2027. My background includes building and running an IT department as Director of IT, a cloud consulting internship at AWS, and service in the U.S. Navy. I also founded [Terminal Software](https://terminalsoftware.gg), an independent game studio.
-
 [Portfolio](https://adamnuccio.com) · [LinkedIn](https://www.linkedin.com/in/adam-nuccio/) · [adam@adamnuccio.com](mailto:adam@adamnuccio.com)
 
 ## Modeling and mathematics
