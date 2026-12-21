@@ -124,7 +124,7 @@ jobs:
               )
 
               if result.returncode != 0:
-                  print(f"Skipping {full_name}: clone failed")
+                  print("Skipping a repository: clone failed")
                   return False
 
               return True
@@ -144,7 +144,7 @@ jobs:
               )
 
               if result.returncode != 0:
-                  print(f"cloc failed for {repo_path}")
+                  print("cloc failed for a repository")
                   return {}
 
               try:
@@ -225,8 +225,6 @@ jobs:
                   full_name = repo["full_name"]
                   repo_path = temp_root / full_name.replace("/", "__")
 
-                  print(f"Scanning {full_name}")
-
                   if not clone_repo(full_name, repo_path):
                       continue
 
@@ -287,8 +285,6 @@ jobs:
           )
 
           print(f"Included repositories: {len(filtered_repos)}")
-          for repo in filtered_repos:
-              print(f"- {repo['full_name']}")
 
           print("Line totals:")
           for language, lines in lines_items:
